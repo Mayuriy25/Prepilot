@@ -1,0 +1,88 @@
+
+.dashboard {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 30px;
+}
+
+.dashboard .eyebrow {
+  color: #8b5cf6;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.dashboard h1 {
+  font-size: 36px;
+  margin: 12px 0;
+}
+
+.dashboard .description {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.dashboard h2 {
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.dashboard .career-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.dashboard .career-card {
+  padding: 28px;
+  text-align: left;
+  background: white;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.dashboard .career-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.dashboard .career-card span {
+  font-size: 28px;
+}
+
+.dashboard .career-card h3 {
+  margin: 16px 0 8px;
+}
+
+.dashboard .career-card p {
+  color: #777;
+  line-height: 1.5;
+}
+
+.dashboard .text-button {
+  margin-top: 30px;
+  padding: 10px 0;
+  border: none;
+  background: transparent;
+  color: #8054d9;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+@media (max-width: 650px) {
+  .dashboard .career-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .dashboard h1 {
+    font-size: 28px;
+  }
+
+  .dashboard {
+    padding: 35px 18px;
+  }
+}

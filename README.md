@@ -62,28 +62,48 @@ PrePilot is a career preparation platform designed to help students and aspiring
 ## 📁 Project Structure
 
 ```text
-PrePilot/
+project-root/
 ├── Backend/
-│   ├── config/
-│   ├── controller/
-│   ├── middleware/
-│   ├── models/
-│   ├── routes/
-│   ├── utils/
+│   ├── config/         
+│   ├── controller/     
+│   ├── middleware/     
+│   ├── models/         
+│   ├── node_modules/   
+│   ├── routes/         
+│   ├── utils/          
+│   ├── .env
+│   ├── .env.example
+│   ├── .gitignore
+│   ├── package-lock.json
+│   ├── package.json
 │   └── server.js
-│
 ├── frontend/
-│   ├── public/
-│   └── src/
-│       ├── components/
-│       │   ├── Auth/
-│       │   ├── Career/
-│       │   ├── Courses/
-│       │   └── Dashboard/
-│       ├── App.jsx
-│       └── App.css
-│
-└── README.md
+│   ├── node_modules/
+│   ├── src/
+│   │   ├── components/
+│   │   │   ├── Auth/
+│   │   │   │   └── Auth.jsx
+│   │   │   ├── Career/       
+│   │   │   ├── Courses/
+│   │   │   │   ├── CourseDetails/   
+│   │   │   │   ├── CreateCourse/    
+│   │   │   │   ├── Cources.jsx       
+│   │   │   │   └── Courses.css
+│   │   │   ├── Dashboard/
+│   │   │   │   ├── Dashboard.css    
+│   │   │   │   └── Dashboard.jsx     
+│   │   │   ├── CustomCursor.jsx
+│   │   │   └── Navbar.jsx
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── eslint.config.js
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package-lock.json
+│   ├── package.json
+│   └── readme.md
+└── .gitignore
 ```
 
 ## ⚙️ Installation and Setup
@@ -127,7 +147,7 @@ JWT_SECRET=your_secret_key
 
 Never commit your actual `.env` file.
 
-## 📌 Project Status
+## 🚧  📌 Project Status
 
 **Status: In Development**
 

@@ -1,0 +1,84 @@
+
+.career-section {
+  width: min(100%, 950px);
+  margin: 65px auto 30px;
+  text-align: center;
+  animation: enter 350ms ease both;
+}
+
+.career-section h1 {
+  margin-bottom: 12px;
+  color: var(--lavender-text);
+  font-size: 36px;
+}
+
+.career-section h2 {
+  margin: 35px 0 22px;
+  color: var(--lavender-text);
+  font-size: 21px;
+}
+
+.career-section .description {
+  margin-bottom: 25px;
+}
+
+.career-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.career-card {
+  padding: 28px;
+  border: 1px solid var(--lavender-border);
+  border-radius: var(--radius-card);
+  background: var(--white);
+  color: var(--lavender-text);
+  text-align: left;
+  cursor: pointer;
+  transition: transform 200ms ease, box-shadow 200ms ease,
+    border-color 200ms ease;
+}
+
+.career-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--lavender);
+  box-shadow: var(--shadow-soft);
+}
+
+.career-card span {
+  display: block;
+  margin-bottom: 15px;
+  font-size: 30px;
+}
+
+.career-card h3 {
+  margin-bottom: 9px;
+}
+
+.career-card p {
+  color: var(--lavender-muted);
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .career-section {
+    margin-top: 40px;
+  }
+
+  .career-section h1 {
+    font-size: 29px;
+  }
+
+  .career-section h2 {
+    font-size: 18px;
+  }
+
+  .career-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .career-card {
+    padding: 23px;
+  }
+}
